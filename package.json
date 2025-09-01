@@ -1,0 +1,13 @@
+{
+  "name": "tjdash",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "services/*"
+  ],
+  "scripts": {
+    "dev:customer": "npm --workspace apps/customer run dev",
+    "dev:picker": "npm --workspace apps/picker run dev",
+    "dev:driver": "npm --workspace apps/driver run dev"
+  }
+}
