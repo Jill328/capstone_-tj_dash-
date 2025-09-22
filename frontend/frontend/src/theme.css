@@ -1,0 +1,39 @@
+body {
+    font-family: 'Amatic SC', cursive, sans-serif;
+    background: #faf6f1;
+    margin: 0;
+    color: #333;
+}
+
+h1,h2, h3 {
+    color: #8b1e24;
+    margin-top: 0;
+}
+
+nav {
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+}
+
+button {
+    background: #8b1e24;
+    border: none;
+    color: #fff;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+button:hover {
+    background: #a7282e;
+}
+
+.card {
+    border: 1px solid #eee;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    padding: 12px;
+}
+

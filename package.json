@@ -2,12 +2,31 @@
   "name": "tjdash",
   "private": true,
   "workspaces": [
-    "apps/*",
-    "services/*"
+    "frontend/*",
+    "backend/*"
   ],
   "scripts": {
-    "dev:customer": "npm --workspace apps/customer run dev",
-    "dev:picker": "npm --workspace apps/picker run dev",
-    "dev:driver": "npm --workspace apps/driver run dev"
+    "dev:customer": "npm --workspace frontend/customer run dev",
+    "dev:shopper": "npm --workspace frontend/shopper run dev",
+    "dev:driver": "npm --workspace frontend/driver run dev",
+    "dev:api": "npm --workspace backend/services run dev",
+
+    "build:customer": "npm --workspace frontend/customer run build",
+    "build:shopper": "npm --workspace frontend/shopper run build",
+    "build:driver": "npm --workspace frontend/driver run build",
+    "build:api": "npm --workspace backend/services run build",
+
+    "dev": "npm run dev:api & npm run dev:customer & npm run dev:shopper & npm run dev:driver"
+  },
+
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "jsonwebtoken": "^9.0.2"
   }
+
+
+
+  
 }
+
+
